@@ -12,7 +12,7 @@
 <img src="https://komarev.com/ghpvc/?username=shsu&style=for-the-badge&color=5ef28a&label=PROFILE+VIEWS"/> <img src="https://img.shields.io/badge/status-caffeinated-ff9f1c?style=for-the-badge&logo=buymeacoffee&logoColor=white"/> <img src="https://img.shields.io/badge/uptime-99.99%25-5ef28a?style=for-the-badge&logo=statuspage&logoColor=white"/>
 
 <p><sub>RECRUITER SIGNAL BRIEF · shsu</sub></p>
-<h2>Frontend or full-stack engineer</h2>
+<h2>SRE engineer</h2>
 <p><strong>● Building and sharing work in public</strong></p>
 
 </div>
@@ -21,7 +21,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · HTML</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>SRE engineer · Kubernetes · Python · JavaScript</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>36 contributions · 6 active days</p></td>
 </tr>
