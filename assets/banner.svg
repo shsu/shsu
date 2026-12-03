@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 448" width="880" height="448" shape-rendering="crispEdges" font-family="'Courier New',monospace">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0ff" stop-opacity=".25"/><stop offset="1" stop-color="#0ff" stop-opacity="0"/></linearGradient>
+    <style>
+      .cur{animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:0}}
+      .z{animation:z 3s ease-in-out infinite}@keyframes z{0%,100%{opacity:.2}50%{opacity:1}}
+      .cloud{animation:c 20s ease-in-out infinite alternate}@keyframes c{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+      .l{opacity:0;animation:t .1s forwards}
+      @keyframes t{to{opacity:1}}
+      .l1{animation-delay:.3s}.l2{animation-delay:.9s}.l3{animation-delay:1.5s}.l4{animation-delay:2.1s}.l5{animation-delay:2.7s}.l6{animation-delay:3.3s}.l7{animation-delay:3.9s}
+    </style>
+  </defs>
+  <rect width="880" height="448" rx="16" fill="#1b2233"/>
+  <g fill="#222c42"><rect x="40" y="0" width="6" height="352"/><rect x="300" y="0" width="6" height="352"/><rect x="620" y="0" width="6" height="352"/><rect x="800" y="0" width="6" height="352"/></g>
+  <!-- window -->
+  <rect x="32" y="48" width="208" height="168" fill="#10141f"/>
+  <rect x="40" y="56" width="92" height="72" fill="#a0b4cc"/><rect x="140" y="56" width="92" height="72" fill="#a0b4cc"/>
+  <rect x="40" y="136" width="92" height="72" fill="#a0b4cc"/><rect x="140" y="136" width="92" height="72" fill="#a0b4cc"/>
+  <g class="cloud" fill="#fff"><rect x="44" y="80" width="48" height="12"/><rect x="52" y="72" width="28" height="8"/><rect x="108" y="150" width="44" height="12"/><rect x="116" y="142" width="24" height="8"/></g>
+  <rect x="24" y="216" width="224" height="12" fill="#5a3a2a"/>
+  <!-- sign -->
+  <rect x="296" y="40" width="268" height="52" fill="#f1e8d0" stroke="#0e1018" stroke-width="4"/>
+  <text x="430" y="78" text-anchor="middle" font-size="34" font-weight="bold" fill="#1a1a1a" letter-spacing="3">STEVEN HSU</text>
+  <!-- clock -->
+  <circle cx="768" cy="64" r="30" fill="#f1e8d0" stroke="#0e1018" stroke-width="4"/>
+  <path d="M768 64 L756 56 M768 64 L768 44" stroke="#222" stroke-width="3"/>
+  <!-- shelves -->
+  <rect x="680" y="176" width="176" height="12" fill="#6a4a38"/><rect x="680" y="248" width="176" height="12" fill="#6a4a38"/>
+  <rect x="684" y="140" width="28" height="36" fill="#3b78c4"/><rect x="684" y="148" width="28" height="6" fill="#8ab4e8"/>
+  <rect x="716" y="136" width="16" height="40" fill="#f2d03a"/><rect x="736" y="136" width="14" height="40" fill="#e8442a"/>
+  <rect x="752" y="140" width="8" height="36" fill="#6cd44a"/><rect x="764" y="132" width="10" height="44" fill="#7a1c1c"/>
+  <text class="z" x="794" y="288" font-size="26" fill="#6b7488">z</text>
+  <!-- lamp -->
+  <rect x="280" y="136" width="48" height="20" fill="#f2cc4a"/>
+  <polygon points="280,156 328,156 368,264 248,264" fill="#2a2f3d"/><rect x="296" y="200" width="8" height="64" fill="#555c70"/>
+  <!-- monitor -->
+  <rect x="328" y="112" width="240" height="144" fill="#1c212e" stroke="#2b3246" stroke-width="4"/>
+  <rect x="336" y="120" width="224" height="128" fill="#0d1520"/>
+  <g font-size="11" fill="#5ef28a">
+    <text class="l l1" x="344" y="136">ha-daikinone: live_check: source cr…</text>
+    <text class="l l2" x="344" y="152">ha-daikinone: tests: pin the Home A…</text>
+    <text class="l l3" x="344" y="168">chrome-extensi: bc-parks: BC Parks</text>
+    <text class="l l4" x="344" y="184">chrome-extensi: tab-refresher: MV3</text>
+    <text class="l l5" x="344" y="204" fill="#e8f0ff">$ git log --oneline</text>
+    <text class="l l6" x="344" y="220">ha-daikinone: chore: adopt 2026.8…</text>
+    <text class="l l7" x="344" y="236">$ <tspan class="cur" fill="#e8f0ff">█</tspan></text>
+  </g>
+  <rect x="336" y="120" width="224" height="128" fill="url(#glow)"/>
+  <!-- desk -->
+  <rect x="264" y="264" width="368" height="24" fill="#8a5a3c"/>
+  <rect x="280" y="288" width="12" height="64" fill="#6a4228"/><rect x="604" y="288" width="12" height="64" fill="#6a4228"/>
+  <rect x="552" y="232" width="24" height="32" fill="#d8d4c8"/><rect x="576" y="240" width="8" height="12" fill="#d8d4c8"/>
+  <!-- chair -->
+  <rect x="496" y="240" width="16" height="56" fill="#2a2f3d"/><rect x="440" y="296" width="72" height="12" fill="#2a2f3d"/><rect x="468" y="308" width="12" height="52" fill="#2a2f3d"/>
+  <!-- plant -->
+  <rect x="164" y="248" width="8" height="64" fill="#2e9a4a"/>
+  <g fill="#2e9a4a"><rect x="144" y="264" width="28" height="12"/><rect x="172" y="280" width="28" height="12"/><rect x="136" y="284" width="28" height="12"/><rect x="164" y="256" width="36" height="12"/></g>
+  <rect x="140" y="312" width="56" height="8" fill="#a8573a"/><rect x="144" y="320" width="48" height="40" fill="#c0653f"/>
+  <!-- floor -->
+  <rect y="352" width="880" height="96" fill="#2e2018"/>
+  <g fill="#3a281e"><rect y="384" width="880" height="3"/><rect y="416" width="880" height="3"/></g>
+  <!-- cat -->
+  <g fill="#e8a05a"><rect x="704" y="336" width="64" height="24"/><rect x="752" y="324" width="24" height="20"/><rect x="752" y="320" width="6" height="6"/><rect x="770" y="320" width="6" height="6"/><rect x="684" y="346" width="24" height="6" fill="#c8793a"/></g>
+  <text x="866" y="438" text-anchor="end" font-size="11" fill="#556">~/shsu</text>
+</svg>
