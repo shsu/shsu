@@ -1,8 +1,15 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=gradient&customColorList=12,20,24,30&text=Steven%20Hsu&fontSize=56&fontColor=5ef28a&fontAlignY=38&animation=twinkling&desc=SRE%20%C2%B7%20Kubernetes%20%C2%B7%20Home%20Automation%20%C2%B7%20Open%20Source&descAlignY=62&descSize=16" width="100%" alt="header"/>
+
 <img src="assets/banner.svg" alt="Steven Hsu's desk" width="100%"/>
 
 <a href="https://github.com/shsu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=5EF28A&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+steven+hsu;%24+kubectl+get+pods+--all-namespaces;%24+git+commit+-m+%22ship+it%22;%24+echo+%22hello%2C+world%22" alt="typing banner"/></a>
+
+
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/> <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/> <img src="https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/> <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/> <img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+<img src="https://komarev.com/ghpvc/?username=shsu&style=for-the-badge&color=5ef28a&label=PROFILE+VIEWS"/> <img src="https://img.shields.io/badge/status-caffeinated-ff9f1c?style=for-the-badge&logo=buymeacoffee&logoColor=white"/> <img src="https://img.shields.io/badge/uptime-99.99%25-5ef28a?style=for-the-badge&logo=statuspage&logoColor=white"/>
 
 <p><sub>RECRUITER SIGNAL BRIEF · shsu</sub></p>
 <h2>Frontend or full-stack engineer</h2>
@@ -79,3 +86,4 @@
 </table>
 
 <p align="center"><sub>Steven Hsu · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shsu">GitSkins</a></sub></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=gradient&customColorList=12,20,24,30&animation=twinkling" width="100%" alt="footer"/>

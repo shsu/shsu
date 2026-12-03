@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 448" width="880" height="448" shape-rendering="crispEdges" font-family="'Courier New',monospace">
-  <defs>
+  <defs><filter id="g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="scr"><rect x="336" y="120" width="224" height="128"/></clipPath>
     <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0ff" stop-opacity=".25"/><stop offset="1" stop-color="#0ff" stop-opacity="0"/></linearGradient>
     <style>
-      .cur{animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:0}}
+      .neon{animation:n 4s infinite}@keyframes n{0%,18%,22%,60%,100%{opacity:1}20%,62%{opacity:.55}}.pulse{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}.tw{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.1}}.scan{animation:sc 6s linear infinite}@keyframes sc{from{transform:translateY(0)}to{transform:translateY(120px)}}.cur{animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:0}}
       .z{animation:z 3s ease-in-out infinite}@keyframes z{0%,100%{opacity:.2}50%{opacity:1}}
       .cloud{animation:c 20s ease-in-out infinite alternate}@keyframes c{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
       .l{opacity:0;animation:t .1s forwards}
@@ -16,11 +16,12 @@
   <rect x="32" y="48" width="208" height="168" fill="#10141f"/>
   <rect x="40" y="56" width="92" height="72" fill="#a0b4cc"/><rect x="140" y="56" width="92" height="72" fill="#a0b4cc"/>
   <rect x="40" y="136" width="92" height="72" fill="#a0b4cc"/><rect x="140" y="136" width="92" height="72" fill="#a0b4cc"/>
+  <g fill="#fff"><rect class="tw" x="70" y="90" width="4" height="4"/><rect class="tw" x="190" y="100" width="4" height="4" style="animation-delay:.8s"/><rect class="tw" x="90" y="170" width="4" height="4" style="animation-delay:1.4s"/><rect class="tw" x="200" y="180" width="4" height="4" style="animation-delay:.3s"/></g>
   <g class="cloud" fill="#fff"><rect x="44" y="80" width="48" height="12"/><rect x="52" y="72" width="28" height="8"/><rect x="108" y="150" width="44" height="12"/><rect x="116" y="142" width="24" height="8"/></g>
   <rect x="24" y="216" width="224" height="12" fill="#5a3a2a"/>
   <!-- sign -->
-  <rect x="296" y="40" width="268" height="52" fill="#f1e8d0" stroke="#0e1018" stroke-width="4"/>
-  <text x="430" y="78" text-anchor="middle" font-size="34" font-weight="bold" fill="#1a1a1a" letter-spacing="3">STEVEN HSU</text>
+  <rect x="296" y="40" width="268" height="52" fill="#0b0f1a" stroke="#5ef28a" stroke-width="3" filter="url(#g)"/>
+  <rect x="300" y="44" width="260" height="44" fill="#0b0f1a"/><text class="neon" filter="url(#g)" x="430" y="78" text-anchor="middle" font-size="34" font-weight="bold" fill="#5ef28a" letter-spacing="3">STEVEN HSU</text>
   <!-- clock -->
   <circle cx="768" cy="64" r="30" fill="#f1e8d0" stroke="#0e1018" stroke-width="4"/>
   <path d="M768 64 L756 56 M768 64 L768 44" stroke="#222" stroke-width="3"/>
@@ -45,7 +46,7 @@
     <text class="l l6" x="344" y="220">ha-daikinone: chore: adopt 2026.8…</text>
     <text class="l l7" x="344" y="236">$ <tspan class="cur" fill="#e8f0ff">█</tspan></text>
   </g>
-  <rect x="336" y="120" width="224" height="128" fill="url(#glow)"/>
+  <rect x="336" y="120" width="224" height="128" fill="url(#glow)"/><g clip-path="url(#scr)"><rect class="scan" x="336" y="110" width="224" height="6" fill="#5ef28a" opacity=".12"/></g><rect class="pulse" x="324" y="108" width="248" height="152" fill="none" stroke="#5ef28a" stroke-width="2" filter="url(#g)"/>
   <!-- desk -->
   <rect x="264" y="264" width="368" height="24" fill="#8a5a3c"/>
   <rect x="280" y="288" width="12" height="64" fill="#6a4228"/><rect x="604" y="288" width="12" height="64" fill="#6a4228"/>
